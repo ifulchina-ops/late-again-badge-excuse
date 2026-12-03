@@ -1,10 +1,12 @@
 // Late Again: Funniest One-Line Excuse
 // Program/v1 entry: writes exactly one line (1-159 chars) to /output/entry.txt.
 //
-// Method: thirteen candidate excuses were drafted, then eliminated pairwise
-// against the published judge brief, in its own order. The R2 audit added
-// a thirteenth candidate that reframes punctuality itself as a pending
-// bureaucratic decision, and re-ran the elimination:
+// Method: candidate excuses were drafted, then eliminated pairwise
+// against the published judge brief, in its own order. The R3 audit
+// re-scored the earlier winners against their judged results (the badge
+// scene placed #150; the abstract review quip placed #1045) and added
+// four scene-based candidates built on the winning structure — a concrete
+// workplace scene, a visual twist, and a measurable duration:
 //   1. reads as an excuse for being late to work, funny in one line
 //   2. earns its laugh in the words, no setup or explanation needed
 //   3. keeps a straight face, like something said to a boss
@@ -85,8 +87,28 @@ const candidates: Candidate[] = [
   },
   {
     line: "Sorry I'm late — I arrived on time; my arrival is still under review.",
-    scores: [5, 5, 5, 5, 5],
-    note: "R2 winner: deadpan paradox in 69 chars — he was punctual, yet the lateness is procedural; no commute, alarm, or pet premise, and nothing bolted on.",
+    scores: [4, 3, 4, 3, 5],
+    note: "R2 winner, re-scored in the R3 audit after it judged #1045/3069: an abstract system-paradox quip with no scene, no visual twist, and no measurable duration; the lateness itself blurs (he arrived on time) and the review premise is likelier in the field. It keeps only the tightness point.",
+  },
+  {
+    line: "Sorry I'm late — I sat at my desk on the wrong floor for twenty minutes before anyone told me the whole team had moved upstairs.",
+    scores: [5, 5, 5, 5, 4],
+    note: "R3 primary: concrete desk scene on an identical wrong floor, visual twist (whole team moved upstairs), measurable twenty minutes; straight-faced to a boss.",
+  },
+  {
+    line: "Sorry I'm late — the fire drill ended, but the roof door only opens from inside, so we waited up there fourteen minutes until someone missed us.",
+    scores: [5, 5, 5, 5, 4],
+    note: "R3 backup: roof fire-drill trap with a fourteen-minute wait; same structure, held in reserve.",
+  },
+  {
+    line: "Sorry I'm late — I could see my meeting through the glass wall, but nobody inside could hear me asking for the door code for eleven minutes.",
+    scores: [5, 5, 5, 5, 4],
+    note: "Glass-wall scene, eleven minutes; visible-but-unheard twist is a beat more contrived than the wrong floor.",
+  },
+  {
+    line: "Sorry I'm late — I shared the lift with the CEO, who stopped at all nine floors to hold the door, and leaving before him felt like a resignation.",
+    scores: [5, 5, 4, 4, 4],
+    note: "CEO lift scene; nine floors is concrete, but the resignation beat needs explaining to land straight-faced.",
   },
 ];
 
