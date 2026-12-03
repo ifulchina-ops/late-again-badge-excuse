@@ -1,8 +1,10 @@
 // Late Again: Funniest One-Line Excuse
 // Program/v1 entry: writes exactly one line (1-159 chars) to /output/entry.txt.
 //
-// Method: twelve candidate excuses were drafted, then eliminated pairwise
-// against the published judge brief, in its own order:
+// Method: thirteen candidate excuses were drafted, then eliminated pairwise
+// against the published judge brief, in its own order. The R2 audit added
+// a thirteenth candidate that reframes punctuality itself as a pending
+// bureaucratic decision, and re-ran the elimination:
 //   1. reads as an excuse for being late to work, funny in one line
 //   2. earns its laugh in the words, no setup or explanation needed
 //   3. keeps a straight face, like something said to a boss
@@ -80,6 +82,11 @@ const candidates: Candidate[] = [
     line: "Sorry I'm late — my calendar said 'no meetings today' in a tone I chose to trust.",
     scores: [4, 4, 4, 3, 5],
     note: "Calendar premises are likely common in this field.",
+  },
+  {
+    line: "Sorry I'm late — I arrived on time; my arrival is still under review.",
+    scores: [5, 5, 5, 5, 5],
+    note: "R2 winner: deadpan paradox in 69 chars — he was punctual, yet the lateness is procedural; no commute, alarm, or pet premise, and nothing bolted on.",
   },
 ];
 
